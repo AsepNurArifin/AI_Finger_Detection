@@ -74,7 +74,7 @@ AI_Finger_Detection/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/your-username/AI-Finger-Detection.git
+git clone https://github.com/AsepNurArifin/AI_Finger_Detection.git
 ```
 
 ---
@@ -82,7 +82,7 @@ git clone https://github.com/your-username/AI-Finger-Detection.git
 ### 2. Navigate to Project Folder
 
 ```bash
-cd AI-Finger-Detection
+cd AI_Finger_Detection
 ```
 
 ---
