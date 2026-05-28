@@ -17,11 +17,19 @@ class UIManager:
             (40, 40, 40),
             -1
         )
-
+        cv2.putText(
+            frame,
+            'AI Finger Detection',
+            (20, 30),
+            cv2.FONT_HERSHEY_SIMPLEX,
+            0.6,
+            (255, 255, 255),
+            2
+        )
         cv2.putText(
             frame,
             f'Finger: {stableNumber}',
-            (20, 50),
+            (20, 65),
             cv2.FONT_HERSHEY_SIMPLEX,
             1,
             (255, 255, 255),
@@ -31,7 +39,7 @@ class UIManager:
         cv2.putText(
             frame,
             f'FPS: {int(fps)}',
-            (20, 90),
+            (20, 105),
             cv2.FONT_HERSHEY_SIMPLEX,
             0.8,
             (0, 255, 0),

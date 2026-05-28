@@ -4,6 +4,7 @@ import time
 from core.hand_detector import HandDetector
 from core.finger_counter import FingerCounter
 from core.speech import Speaker
+from core.ui import UIManager
 
 
 # =========================
@@ -28,6 +29,7 @@ counter = FingerCounter()
 
 speaker = Speaker()
 
+ui = UIManager()
 # =========================
 # STABILIZATION VARIABLES
 # =========================
@@ -141,42 +143,10 @@ while True:
     # =========================
     # DISPLAY
     # =========================
-    cv2.rectangle(
+    frame = ui.drawPanel(
         frame,
-        (10, 10),
-        (260, 120),
-        (40, 40, 40),
-        -1
-    )
-
-    # title
-    cv2.putText(
-        frame,
-        'AI Finger Detection',
-        (20, 30),
-        cv2.FONT_HERSHEY_SIMPLEX,
-        0.6,
-        (255, 255, 255),
-        2
-    )
-
-    cv2.putText(
-        frame,
-        f'Finger: {stableNumber}',
-        (20, 50),
-        cv2.FONT_HERSHEY_SIMPLEX,
-        1,
-        (255, 0, 255),
-        2
-    )
-    cv2.putText(
-        frame,
-        f'FPS: {int(fps)}',
-        (20, 100),
-        cv2.FONT_HERSHEY_SIMPLEX,
-        0.8,
-        (0, 255, 0),
-        2
+        stableNumber,
+        fps
     )
 
     cv2.imshow(
